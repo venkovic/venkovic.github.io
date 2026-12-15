@@ -31,4 +31,15 @@ Software Developer @ [NXP Semiconductors](https://www.nxp.com/) <!--(09/2022 - 0
 
 In reverse chronological order:
 
-Bravo Award, [NXP Semiconductors](https://www.nxp.com/) <!--(2023)--><br />USNCCM14 Travel Award, [US Association of Computational Mechanics](https://www.usacm.org/) <!--(2017)--><br />HEMI Travel Grant, [Hopkins Extreme Materials Institute](https://hemi.jhu.edu/) <!--(2016)--><br />Meyerhoff Fellowship, [Johns Hopkins University](https://www.jhu.edu/) <!--(2013)--><br />CEE Department Fellowship (unclaimed), [MIT](http://www.mit.edu/) <!--(2013)--><br />Canadian National Scholarship, [Canadian National Railway Company](https://www.cn.ca/en/) <!--(2013)--><br />Excellence Award, [Université Laval](https://www.ulaval.ca/en/) <!--(2013)--><br />Michael Smith Foreign Study Supplement, [NSERC](http://www.nserc-crsng.gc.ca/index_eng.asp) <!--(2011)--><br />Alexander Graham Bell Scholarship, [NSERC](http://www.nserc-crsng.gc.ca/index_eng.asp) <!--(2011)--><br />Inter-University Scholarship, [CRIB](https://lecrib.ca/en/index.php) <!--(2011)--><br />Master's Scholarship, 2nd-best candidature in Province of Quebec, [FQRNT](http://www.frqnt.gouv.qc.ca/en/accueil) <!--(2011)--><br />Undergraduate Student Research Award, [NSERC](http://www.nserc-crsng.gc.ca/index_eng.asp) <!--(2010)--><br />Merit Scholarship (unclaimed), [CROUS](http://www.crous-paris.fr/) <!--(2006)-->
+Bravo Award, [NXP Semiconductors](https://www.nxp.com/) <!--(2023)-->
+<br />USNCCM14 Travel Award, [US Association of Computational Mechanics](https://www.usacm.org/) <!--(2017)-->
+<br />HEMI Travel Grant, [Hopkins Extreme Materials Institute](https://hemi.jhu.edu/) <!--(2016)-->
+<br />ME Graduate Research Assistantship (unclaimed), [McGill University](https://mcgill.ca/)
+<br />Meyerhoff Fellowship, [Johns Hopkins University](https://www.jhu.edu/) <!--(2013)--><br />CEE Department Fellowship (unclaimed), [MIT](http://www.mit.edu/) <!--(2013)-->
+<br />Canadian National Scholarship, [Canadian National Railway Company](https://www.cn.ca/en/) <!--(2013)-->
+<br />Excellence Award, [Université Laval](https://www.ulaval.ca/en/) <!--(2013)--><br />Michael Smith Foreign Study Supplement, [NSERC](http://www.nserc-crsng.gc.ca/index_eng.asp) <!--(2011)-->
+<br />Alexander Graham Bell Scholarship, [NSERC](http://www.nserc-crsng.gc.ca/index_eng.asp) <!--(2011)-->
+<br />Inter-University Scholarship, [CRIB](https://lecrib.ca/en/index.php) <!--(2011)-->
+<br />Master's Scholarship, 2nd-best candidature in Province of Quebec, [FQRNT](http://www.frqnt.gouv.qc.ca/en/accueil) <!--(2011)-->
+<br />Undergraduate Student Research Award, [NSERC](http://www.nserc-crsng.gc.ca/index_eng.asp) <!--(2010)-->
+<br />Merit Scholarship (unclaimed), [CROUS](http://www.crous-paris.fr/) <!--(2006)-->
