@@ -11,7 +11,7 @@ Online profiles @ [ArXiv](https://arxiv.org/search/math?searchtype=author&query=
 In alphabetical order:
 
 
-Algorithms, Approximation Theory, Data Science, Iterative Methods, Linear Algebra, Machine Learning, Numerical Analysis, Scientific Computing, Systems Performance.
+Algorithms, Approximation Theory, Data Science, Iterative Methods, Linear Algebra, Numerical Analysis, Probabilistic Methods, Scientific Computing, Systems Performance.
 
 
 ### *Publications*
